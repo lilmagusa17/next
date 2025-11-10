@@ -1,0 +1,9 @@
+[
+  {
+    "id": "ddd-blue-book",
+    "title": "Domain-Driven Design",
+    "author": "Eric Evans",
+    "price": 130000,
+    "isSold": true
+  }
+]

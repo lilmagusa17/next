@@ -1,0 +1,9 @@
+[
+  {
+    "id": "refactoring-2e",
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "price": 110000,
+    "isSold": false
+  }
+]

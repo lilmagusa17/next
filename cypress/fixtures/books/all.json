@@ -1,0 +1,30 @@
+[
+  {
+    "id": "clean-code",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "price": 120000,
+    "isSold": false
+  },
+  {
+    "id": "ddd-blue-book",
+    "title": "Domain-Driven Design",
+    "author": "Eric Evans",
+    "price": 130000,
+    "isSold": true
+  },
+  {
+    "id": "atomic-habits",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "price": 69000,
+    "isSold": false
+  },
+  {
+    "id": "refactoring-2e",
+    "title": "Refactoring",
+    "author": "Martin Fowler",
+    "price": 110000,
+    "isSold": false
+  }
+]
